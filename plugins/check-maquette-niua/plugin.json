@@ -1,0 +1,8 @@
+{
+  "name": "check-maquette-niua",
+  "version": "1.0.0",
+  "description": "Contrôle maquette Fare Manino glossy : aucun blur, alt, images uniques, viewport, titre.",
+  "entry": "scripts/check_maquette.py",
+  "license": "MIT",
+  "author": "Niua Web Agency"
+}
